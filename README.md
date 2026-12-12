@@ -2,10 +2,12 @@
 
 Site da **Mega Calhas** — instalação, manutenção e fabricação de calhas, rufos, condutores e coifas em Três Fronteiras e região.
 
+- Site: https://mega-calhas.github.io/
 - Orçamento gratuito pelo WhatsApp: (17) 99619-3191
-- Atendimento: segunda a sexta, das 07:00 às 17:00
-- Site: abra o arquivo `index.html` ou acesse pelo GitHub Pages (ative em Settings → Pages, branch `main`, pasta `/ (root)`).
+- Instagram: [@mega.calha](https://www.instagram.com/mega.calha/)
+- Atendimento: das 07:00 às 17:00
 
 ## Arquivos
 
-- `index.html` — site completo (página única, com todos os estilos, scripts e imagens embutidos)
+- `index.html` — site completo (página única, com estilos, scripts e imagens embutidos)
+- `.well-known/security.txt` — contato para relatos de segurança

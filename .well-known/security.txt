@@ -1,0 +1,4 @@
+Contact: https://wa.me/5517996193191
+Expires: 2027-12-12T00:00:00.000Z
+Preferred-Languages: pt-BR
+Canonical: https://mega-calhas.github.io/.well-known/security.txt
